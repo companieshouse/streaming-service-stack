@@ -1,5 +1,5 @@
 terraform {
-  required_version = ">= 1.3.0, < 2.0.0"
+  required_version = ">= 1.3, < 2.0"
 
   required_providers {
     aws = {
@@ -20,11 +20,6 @@ terraform {
 
 provider "aws" {
   region = var.aws_region
-}
-
-moved {
-  from = module.ecs-cluster
-  to   = module.ecs_cluster
 }
 
 module "ecs_cluster" {
